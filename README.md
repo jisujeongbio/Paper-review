@@ -20,5 +20,5 @@ We organized this journal club to share knowledge from each member’s area of e
 | 2026-11-01 | Break |
 | 2026-11-15 | Break |
 | 2026-11-29 | Break |
-| 2026-12-06 | **-**<br>- et al. (-), *-* | - | Kang | - |
-| 2026-12-20 | **-**<br>- et al. (-), *-* | - | **Jisu Jeong** | - |
+| 2026-12-06 | **-**<br>- et al. (-), *-* | - | **Jisu Jeong** | - |
+| 2026-12-20 | **-**<br>- et al. (-), *-* | - | Kang | - |
